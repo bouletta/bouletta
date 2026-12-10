@@ -1,16 +1,18 @@
-## Hi there 👋
+# Aatae Boulette
 
-<!--
-**bouletta/bouletta** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Applied AI / ML engineering.
 
-Here are some ideas to get you started:
+## Public projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Gemma 4 Developer Agent](https://github.com/bouletta/gemma4-dev-agent-sft) — graph-only code-repair agent, STaR self-distillation, LoRA/QLoRA SFT, multi-GPU training, and verified loss masking.
+- [Grounded RAG Service](https://github.com/bouletta/RAG-implementation) — hybrid retrieval, bounded model calls, checked citations, abstention, authentication, rate limits, Docker packaging, and tests.
+- [Hierarchical Bayesian MMM](https://github.com/bouletta/bayesian-mmm-public) — PyMC model with carryover, saturation, partial pooling, uncertainty quantification, and chronological holdout evaluation.
+- [Real-Time Autotune Engine](https://github.com/bouletta/A-real-time-Autotune-engine) — C++ real-time audio processing, pitch tracking, harmonic resynthesis, and overlap-add.
+- [CADOT Object Detection](https://github.com/bouletta/3A-SIC-CADOT) — object detection experiments on the IEEE ICIP 2025 CADOT dataset.
+- [EIT CT Project](https://github.com/bouletta/Project_EIT_CT_2025) — CT processing, finite-element mesh generation, conductivity mapping, and EIT simulation.
+
+## Technologies
+
+Python · C++ · PyTorch · PyMC · FastAPI · Docker · NumPy · SciPy · Linux · Slurm
+
+[LinkedIn](https://www.linkedin.com/in/aatae-boulette)
